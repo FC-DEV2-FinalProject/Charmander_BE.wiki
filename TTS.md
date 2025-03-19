@@ -11,6 +11,8 @@
   - 음성을 텍스트로 변환함.
 - RVC(Retrieval-based Voice Conversion)
   - 화자의 억양과 특성을 보존하면서 음성 간 변환을 수행하는 AI Model
+- Vocoder
+  - 목소리 부호화?
 
 ## 구현 방법
 
