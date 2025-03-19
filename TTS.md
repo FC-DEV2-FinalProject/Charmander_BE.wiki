@@ -3,7 +3,7 @@
 - 모델: [Vits](https://github.com/jaywalnut310/vits)
 - 사유: AIHub에서 아나운서 데이터로 사전 학습한 모델을 제공함.
 
-## 제공 방법
+## 구현 방법
 
 ### SaaS
 - [Google/TTS](https://cloud.google.com/text-to-speech?hl=ko)
@@ -15,8 +15,8 @@
 아나운서 컨셉은 Typecast가 가장 자연스러운 목소리가 생성되는 것 같음.
 
 
-### AI 모델
-#### 목록
+### AI
+#### Model
 - [Vits](https://github.com/jaywalnut310/vits)
 - [Vits2](https://github.com/p0p4k/vits2_pytorch)
 - [GPT-SoVits](https://github.com/RVC-Boss/GPT-SoVITS)
