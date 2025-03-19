@@ -11,7 +11,6 @@
   - 음성을 텍스트로 변환함.
 - RVC(Retrieval-based Voice Conversion)
   - 화자의 억양과 특성을 보존하면서 음성 간 변환을 수행하는 AI Model
-- 
 
 ## 구현 방법
 
@@ -32,6 +31,7 @@
 - [GPT-SoVits](https://github.com/RVC-Boss/GPT-SoVITS)
 - [Bert-Vits2](https://github.com/fishaudio/Bert-VITS2)
 - [OpenVoice](https://github.com/myshell-ai/OpenVoice)
+- [xTTS](https://huggingface.co/coqui/XTTS-v2)
 - [FishSpeech](https://github.com/fishaudio/fish-speech)
 - [Nvidia/Tacotron2](https://github.com/NVIDIA/tacotron2)
 
