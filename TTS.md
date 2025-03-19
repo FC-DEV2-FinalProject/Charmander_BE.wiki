@@ -33,6 +33,7 @@
 - [Bert-Vits2](https://github.com/fishaudio/Bert-VITS2)
 - [OpenVoice](https://github.com/myshell-ai/OpenVoice)
 - [FishSpeech](https://github.com/fishaudio/fish-speech)
+- [Nvidia/Tacotron2](https://github.com/NVIDIA/tacotron2)
 
 #### DataSet
 - [AIHub/뉴스 대본 및 앵커 음성 데이터 ](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71557)
