@@ -13,7 +13,7 @@
 - Vocoder
   - 목소리 부호화?
 
-## 구현
+## 구현 후보
 
 ### SaaS
 - [TypeCast](https://typecast.ai/)
