@@ -24,7 +24,7 @@
 - [OpenVoice](https://github.com/myshell-ai/OpenVoice)
 - [FishSpeech](https://github.com/fishaudio/fish-speech)
 
-#### 데이터셋
+#### DataSet
 - [AIHub/뉴스 대본 및 앵커 음성 데이터 ](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71557)
   - 7개 분야에 대한 뉴스 기사 대본(정치, 경제, 사회, 문화, 국제, 지역, 스포츠, IT)
   - 전/현직 아나운서, 아나운서 교육생 86명, 1,132시간
