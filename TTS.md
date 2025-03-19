@@ -1,4 +1,10 @@
+## 최종 결정
+- 방법: AI 기반
+- 모델: [Vits](https://github.com/jaywalnut310/vits)
+- 사유: AIHub에서 아나운서 데이터로 사전 학습한 모델을 제공함.
+
 ## 제공 방법
+
 ### SaaS
 - [Google/TTS](https://cloud.google.com/text-to-speech?hl=ko)
 - [Naver/Clova Voice](https://www.ncloud.com/product/aiService/clovaVoice)
@@ -22,8 +28,3 @@
 - [AIHub/뉴스 대본 및 앵커 음성 데이터 ](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71557)
   - 7개 분야에 대한 뉴스 기사 대본(정치, 경제, 사회, 문화, 국제, 지역, 스포츠, IT)
   - 전/현직 아나운서, 아나운서 교육생 86명, 1,132시간
-
-## 최종 결정
-- 방법: AI 기반
-- 모델: [Vits](https://github.com/jaywalnut310/vits)
-- 사유: AIHub에서 아나운서 데이터로 사전 학습한 모델을 제공함.
