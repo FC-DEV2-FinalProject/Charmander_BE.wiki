@@ -16,10 +16,11 @@
 ## 구현 방법
 
 ### SaaS
-- [Google/TTS](https://cloud.google.com/text-to-speech?hl=ko)
-- [Naver/Clova Voice](https://www.ncloud.com/product/aiService/clovaVoice)
 - [TypeCast](https://typecast.ai/)
 - [ElevenLabs](https://elevenlabs.io/)
+- [AWS/Polly](https://aws.amazon.com/ko/polly/)
+- [Google/TTS](https://cloud.google.com/text-to-speech?hl=ko)
+- [Naver/Clova Voice](https://www.ncloud.com/product/aiService/clovaVoice)
 
 
 아나운서 컨셉은 Typecast가 가장 자연스러운 목소리가 생성되는 것 같음.
@@ -34,6 +35,8 @@
 - [xTTS](https://huggingface.co/coqui/XTTS-v2)
 - [FishSpeech](https://github.com/fishaudio/fish-speech)
 - [Nvidia/Tacotron2](https://github.com/NVIDIA/tacotron2)
+- [Mozilla/TTS](https://github.com/mozilla/TTS)
+
 
 #### DataSet
 - [AIHub/뉴스 대본 및 앵커 음성 데이터 ](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71557)
