@@ -27,7 +27,6 @@
 
 
 ### AI
-#### Model
 - [Vits](https://github.com/jaywalnut310/vits)
 - [Vits2](https://github.com/p0p4k/vits2_pytorch)
 - [GPT-SoVits](https://github.com/RVC-Boss/GPT-SoVITS)
