@@ -1,6 +1,5 @@
 ## 최종 결정
-- 방법: AI 기반
-- 모델: [Vits](https://github.com/jaywalnut310/vits)
+- 방법: AI Model, [Vits](https://github.com/jaywalnut310/vits)
 - 사유: AIHub에서 아나운서 데이터로 사전 학습한 모델을 제공함.
 - 코덱: H.264, 1080p, 
 
