@@ -13,7 +13,7 @@
 - Vocoder
   - 목소리 부호화?
 
-## 구현 방법
+## 구현
 
 ### SaaS
 - [TypeCast](https://typecast.ai/)
@@ -44,3 +44,6 @@
   - 전/현직 아나운서, 아나운서 교육생 86명, 1,132시간
 - [Kaggle/KSS](https://www.kaggle.com/datasets/bryanpark/korean-single-speaker-speech-dataset/data)
   - 전문 여성 성우, 약 12시간, 12853개, 44100Hz Sample 
+
+### 참고 자료
+- [Vits API](https://github.com/Artrajz/vits-simple-api)
