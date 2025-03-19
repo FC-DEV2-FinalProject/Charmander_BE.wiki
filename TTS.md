@@ -2,6 +2,16 @@
 - 방법: AI 기반
 - 모델: [Vits](https://github.com/jaywalnut310/vits)
 - 사유: AIHub에서 아나운서 데이터로 사전 학습한 모델을 제공함.
+- 코덱: H.264, 1080p, 
+
+## 용어 정리
+- TTS(Text To Speech)
+  - 텍스트를 음성으로 변환함.
+- SST(Speech To Text)
+  - 음성을 텍스트로 변환함.
+- RVC(Retrieval-based Voice Conversion)
+  - 화자의 억양과 특성을 보존하면서 음성 간 변환을 수행하는 AI Model
+- 
 
 ## 구현 방법
 
@@ -28,3 +38,5 @@
 - [AIHub/뉴스 대본 및 앵커 음성 데이터 ](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71557)
   - 7개 분야에 대한 뉴스 기사 대본(정치, 경제, 사회, 문화, 국제, 지역, 스포츠, IT)
   - 전/현직 아나운서, 아나운서 교육생 86명, 1,132시간
+- [Kaggle/KSS](https://www.kaggle.com/datasets/bryanpark/korean-single-speaker-speech-dataset/data)
+  - 전문 여성 성우, 약 12시간, 12853개, 44100Hz Sample 
