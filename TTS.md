@@ -1,0 +1,18 @@
+## 모델 조사
+- [Vits](https://github.com/jaywalnut310/vits)
+- [Vits2](https://github.com/p0p4k/vits2_pytorch)
+- [GPT-SoVits](https://github.com/RVC-Boss/GPT-SoVITS)
+- [Bert-Vits2](https://github.com/fishaudio/Bert-VITS2)
+- [OpenVoice](https://github.com/myshell-ai/OpenVoice)
+
+
+
+## 한국어 데이터셋
+> 뉴스 테마에 맞는 데이터만 나열
+- [AIHub/뉴스 대본 및 앵커 음성 데이터 ](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71557)
+  - 7개 분야에 대한 뉴스 기사 대본(정치, 경제, 사회, 문화, 국제, 지역, 스포츠, IT)
+  - 전/현직 아나운서, 아나운서 교육생 86명, 1,132시간
+
+## 선정
+- 모델: Vits
+- 사유: AIHub에서 아나운서 데이터로 사전 학습한 모델을 제공함.
